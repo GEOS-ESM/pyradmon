@@ -55,12 +55,16 @@ echo " "
 echo '(Automation) Editing timeseries input yamls with user info ...'
 cp $PYRADMON_TIMESERIES/test_config_yaml_path.tmpl.geosit.yaml $PYRADMON_TIMESERIES/user_geosit_timeseries_input.yaml
 cp $PYRADMON_TIMESERIES/test_config_yaml_path.tmpl.m21c.yaml $PYRADMON_TIMESERIES/user_m21c_timeseries_input.yaml
+cp $PYRADMON_TIMESERIES/test_config_yaml_path.tmpl.fp.yaml $PYRADMON_TIMESERIES/user_fp_timeseries_input.yaml
 sed -i "s/{user_id}/$USER/g" $PYRADMON_TIMESERIES/user_geosit_timeseries_input.yaml
 sed -i "s/{user_id}/$USER/g" $PYRADMON_TIMESERIES/user_m21c_timeseries_input.yaml
+sed -i "s/{user_id}/$USER/g" $PYRADMON_TIMESERIES/user_fp_timeseries_input.yaml
 sed -i "s|{PYRADMON_TIMESERIES}|$PYRADMON_TIMESERIES|g" $PYRADMON_TIMESERIES/user_geosit_timeseries_input.yaml
 sed -i "s|{PYRADMON_TIMESERIES}|$PYRADMON_TIMESERIES|g" $PYRADMON_TIMESERIES/user_m21c_timeseries_input.yaml
+sed -i "s|{PYRADMON_TIMESERIES}|$PYRADMON_TIMESERIES|g" $PYRADMON_TIMESERIES/user_fp_timeseries_input.yaml
 sed -i "s|test_config_yaml_path.tmpl.geosit.yaml|user_geosit_timeseries_input.yaml|" $PYRADMON_TIMESERIES/user_geosit_timeseries_input.yaml
 sed -i "s|test_config_yaml_path.tmpl.m21c.yaml|user_m21c_timeseries_input.yaml|" $PYRADMON_TIMESERIES/user_m21c_timeseries_input.yaml
+sed -i "s|test_config_yaml_path.tmpl.fp.yaml|user_fp_timeseries_input.yaml|" $PYRADMON_TIMESERIES/user_fp_timeseries_input.yaml
 
 # Check if mod_pyradmon alias exists
 alias mod_pyradmon >& /dev/null
