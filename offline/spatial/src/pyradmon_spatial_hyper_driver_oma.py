@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 
+import sys
 import pyradmon_spatial as prsp
 
 diagfile = sys.argv[1]
