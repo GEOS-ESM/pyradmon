@@ -15,6 +15,7 @@ sensor = {
    'mhs': 'MHS',
    'seviri': 'SEVIRI',
    'ssmis':   'SSMIS',
+   'abi':   'ABI',
 }
 
 satellite = {
@@ -48,4 +49,5 @@ satellite = {
     'metop-b': 'METOP-B',
     'metop-c': 'METOP-C',
     'gcom-w1': 'GCOM-W',
+    'g18': 'GOES-18',
 }

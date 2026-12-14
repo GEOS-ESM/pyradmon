@@ -69,7 +69,8 @@ class PyRadmonBase:
         # equivalent to : self.atms = config['atms']
         # ------------------------------------------
         obs_types = ['atms', 'amsr2', 'amsua', 'amsua_n15', 'avhrr', 'gmi', 
-                    'hirs', 'mhs', 'seviri', 'ssmis', 'cris', 'airs', 'iasi']      
+                    'hirs', 'mhs', 'seviri', 'ssmis', 'cris', 'airs', 'iasi',
+                    'abi']      
         
         for obs_type in obs_types:
             setattr(self, obs_type, config.get(obs_type, 0))
@@ -112,6 +113,10 @@ class PyRadmonBase:
             # Change to the build directory
             os.chdir(target_dir)
             self.logger.info(f'Changed to build directory: {target_dir}')
+
+            os.getcwd()
+            self.logger.info(f'Working directory: {os.getcwd()}')
+
         except Exception as e:
             error_message = f"Error during setup: {e}"
             self.logger.error(error_message, exc_info=True)
@@ -159,6 +164,10 @@ class PyRadmonBase:
             # iasi
             if self.iasi == 1 or str(self.iasi).lower() == 'on':
                 subprocess.run(['./do_iasi.csh', self.expver, self.yyyymmdd, self.hh]) 
+            # abi
+            if self.abi == 1 or str(self.abi).lower() == 'on':
+                subprocess.run(['./do_abi.csh', self.expver, self.yyyymmdd, self.hh]) 
+
 
             # ----------------------------------------------------------------------------------------------------------------
 

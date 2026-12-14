@@ -1,7 +1,7 @@
 # config for pyradmon_driver_spatial.py 
 # -------------------------------------
-expver: f5295_fp
-yyyymmdd: '20250301'
+expver: f544_fp 
+yyyymmdd: '20261201'
 hh: '18'
 
 # Obs Types Switches (Off = 0, On = 1)
@@ -11,7 +11,7 @@ amsr2: 0
 amsua: 0
 amsua_n15: 0
 avhrr: 0
-gmi: 1
+gmi: 0
 hirs: 0
 mhs: 0
 seviri: 0
@@ -19,3 +19,4 @@ ssmis: 0
 cris: 0
 airs: 0
 iasi: 0
+abi: 1
